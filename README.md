@@ -16,7 +16,6 @@
 
 - 📊 Studying **Statistics** at YTÜ, heading toward **data science & AI**
 - 🤖 Leading **AIRLAB**, the AI research team of **YTÜ Sky Lab**: computer vision, NLP and agentic AI groups
-- 🎤 Technical Coordinator of **ARTLAB**, Sky Lab's annual AI summit (8th edition, 600+ attendees)
 - 🧠 Currently going deep on **LLM agents, RAG and tool-using assistants**
 - 🌱 Looking for **internship opportunities** in data science / AI
 
@@ -28,11 +27,9 @@
 |---|---|---|
 | 🛡️ **[DefBoss](https://www.kaggle.com/models/skylab-airlab/deffboss-model)** | Real-time threat detection (weapons, knives, fights) in video streams. Built and labeled a **41K image / 79K+ bbox** dataset, [published on Kaggle](https://www.kaggle.com/datasets/skylab-airlab/defboss-dataset) | YOLOv8, Python |
 | 🍅 **[Flora](https://github.com/skylab-kulubu/Flora)** | Tomato leaf disease detection, AIRLAB project | PyTorch, CV |
-| 🤟 **Sesol** | Turkish Sign Language ⇄ text translation, AIRLAB project | CV, NLP |
 | 📚 **[MyStudyhane](https://mystudyhane.com)** | Free English-learning platform for YTÜ prep students. Founded and built full-stack, **130+ beta users** | Full-stack web |
 | 🦾 **Ultron** | Turkish voice assistant: morning briefings, local LLM via Ollama, custom MCP servers for my own data | Python, Ollama, MCP |
 | 💰 **Finans Pro** | Personal budget tracker with reports, exposed to AI assistants through an MCP server | PHP, SQLite |
-| 🏦 **KKB Hackathon 2026** | Agentic data analytics: BDDK banking sector data ingestion pipeline | Python, Pandas |
 
 ---
 
