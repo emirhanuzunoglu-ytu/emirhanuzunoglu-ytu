@@ -107,16 +107,5 @@ Personal budget tracker with monthly reports and category analysis, connected to
 
 <br/>
 
-## 📈 GitHub activity
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=emirhanuzunoglu-ytu&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0d1117"/>
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=emirhanuzunoglu-ytu&theme=tokyonight&hide_border=true&background=0d1117"/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=emirhanuzunoglu-ytu&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true"/>
-
-</div>
-
 <!-- Footer -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer"/>
